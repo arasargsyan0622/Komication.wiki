@@ -99,3 +99,58 @@ Acceptance Criteria:
 Acceptance Criteria:
 
 - If authorized, I will have a button that will allow me to delete my channel. This button should prompt me to confirm my delete.
+
+# 4. Live messaging
+
+### Read
+
+- As an active server member, I can view messages from a specific channel
+
+Acceptance Criteria:
+
+- I will be able to click on a channel to enter, allowing me to view all the contents of that channel.
+
+### Create
+
+- As an active server member, I will be able to input a text to send a message. 
+
+Acceptance Criteria:
+
+- I will be able to enter a message and click a button or press the return key.
+
+### Delete
+
+- As the owner of the message, I will be able to delete my messages.
+
+Acceptance Criteria:
+
+- I will be able to click on a button and delete my messages.
+
+# 5. Direct messaging
+
+### Read
+
+- As a logged-in user, I will have access my direct messaging inbox.
+- As a logged-in user, I will have a list of conversations from users.
+
+Acceptance Criteria:
+
+- I will have a button that navigates me to my inbox.
+- I will be able to click on a specific user to view our conversation.  
+
+### Create
+
+- As a logged-in user, I can search for another user and send a direct message to the user.
+
+Acceptance Criteria:
+
+- I will be able to enter a username in a input field to filter all the users. 
+- I will be able to click a button next to that user's name that will allow me to send a message to the user. 
+
+### Delete
+
+- As the owner of the message, I will be able to delete my direct messages.
+
+Acceptance Criteria:
+
+- I will be able to click on a button and delete my messages.
