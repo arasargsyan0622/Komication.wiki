@@ -26,7 +26,41 @@ Acceptance Criteria:
 
 ### Read
 
-- As a logged-in user, I will be shown a list of servers they have joined previously and the contents of the first server within the list.
+- As a logged-in user, I will be shown a list of servers I have joined previously and the contents of the first server within the list.
+- As a logged-in user, I can explore all the public servers. 
+
+Acceptance Criteria:
+
+- I will have a button for each server that I have previously visited that will allow me to join.
+- I will have access to a button that will allow me to explore all public servers.
+- I will be able to join any public servers by clicking a button in the explore page.
 
 
+### Create
 
+- As a logged-in user, I can create a new server. 
+
+Acceptance Criteria:
+
+- I will have a button that will allow me to create a new server.
+
+### Update
+
+- As a logged-in owner with the authorization, I will be able to remove the users from the server.
+- As a logged-in owner with the authorization, I will be able to change the name of the server.
+- As a logged-in user in the server, I will be able to leave the server.
+
+
+Acceptance Criteria:
+
+- I will have a button to bring up a form the change the server name/banner. 
+- I will have a button that will allow me to leave the server. 
+- If authorized, I will have a button to remove a user from the server.
+
+### Delete
+
+- As a logged-in owner of the server, I will be able to delete the server and all of its contents. 
+
+Acceptance Criteria:
+
+- If authorized, I will have a button that will allow me to delete my server. This button should prompt me to confirm my delete.
