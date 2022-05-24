@@ -46,8 +46,8 @@ Acceptance Criteria:
 
 ### Update
 
-- As a logged-in owner with the authorization, I will be able to remove the users from the server.
-- As a logged-in owner with the authorization, I will be able to change the name of the server.
+- As a logged-in owner, I will be able to remove the users from the server.
+- As a logged-in owner, I will be able to change the name of the server.
 - As a logged-in user in the server, I will be able to leave the server.
 
 
@@ -64,3 +64,38 @@ Acceptance Criteria:
 Acceptance Criteria:
 
 - If authorized, I will have a button that will allow me to delete my server. This button should prompt me to confirm my delete.
+
+# 3. Channels
+
+### Read
+
+- As a logged-in user, I will be shown a list of channels within a server I have selected.
+- As a logged-in user, I will have access to all the channels.
+
+Acceptance Criteria:
+
+- I will have access to view all of the channels within a server.
+
+### Create
+
+- As a logged-in owner, I can create a new channel. 
+
+Acceptance Criteria:
+
+- I will have a button that will allow me to create a new channel.
+
+### Update
+
+- As a logged-in owner, I will be able to change the name of the channel.
+
+Acceptance Criteria:
+
+- I will have a button to bring up a form to change the channel name. 
+
+### Delete
+
+- As a logged-in owner of the channel, I will be able to delete the channel and all of its contents. 
+
+Acceptance Criteria:
+
+- If authorized, I will have a button that will allow me to delete my channel. This button should prompt me to confirm my delete.
