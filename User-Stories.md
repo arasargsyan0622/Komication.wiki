@@ -22,7 +22,11 @@ Acceptance Criteria:
 - There will be a button to be able to submit a form.
 - Validations will occur if certain conditions are not met for creating a new user and log-in form.
 
+# 2. Servers
 
+### Read
+
+- As a logged-in user, I will be shown a list of servers they have joined previously and the contents of the first server within the list.
 
 
 
