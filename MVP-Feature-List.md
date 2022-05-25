@@ -27,17 +27,3 @@
 
 * A logged in user will have a direct message inbox.
 * A logged in user can send a message to another user. 
-
-***
-
-# Bonus: User Profile
-
-* 
-
-***
-
-# Bonus: Search
-
-* A logged in user can search a message within a channel or a direct message.
-
-***
