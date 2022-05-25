@@ -15,7 +15,7 @@
 
 ***
 
-# Live Chat
+# Live messaging
 
 * Logged in users can create messages within a channel.
 * All users in the channel can view the messages.
